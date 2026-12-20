@@ -1,0 +1,99 @@
+body{
+    background-color: pink;
+}
+.f-into-links a{
+    text-decoration:none;
+    color:#2222;
+}
+.f-info-links a:hover{
+    text-decoration:underline;
+}
+.f-info{
+    height:brem;
+    background-color:#2222;
+    display:flex;
+}
+.card-img-top{
+    height:250px !important;
+    width:100% !important;
+    border-radius:1rem ;
+    object-fit:cover!important;
+    display:block;
+}
+.card{
+    border:none;
+    margin-bottom:2rem;
+}
+.listing-link{
+    text-decoration:none;
+    color:black;
+}
+.navbar-nav a[href="/listings/new"]{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: black;
+    text-decoration: none;
+}
+.edit{
+    display:flex;
+    color:blue;
+}
+
+#chatButton {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #222;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+#chatBox {
+    display: none;
+    position: fixed;
+    bottom: 80px;
+    right: 20px;
+    width: 320px;
+    height: 400px;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    z-index: 1001;
+    box-shadow: 0 4px 15px #999;
+}
+
+.chat-header {
+    background: #222;
+    color: white;
+    padding: 12px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#chatMessages {
+    height: 290px;
+    padding: 10px;
+    overflow-y: auto;
+}
+
+.chat-input {
+    display: flex;
+    padding: 8px;
+    gap: 5px;
+}
+
+.chat-input input {
+    width: 75%;
+    min-width: 0;
+}
+
