@@ -54,7 +54,7 @@ app.post("/chat", async (req, res) => {
     }
 });
 app.get("/",(req,res)=>{
-    res.send("chat yadav");
+    res.redirect("/listings");
 })
 app.get("/contact", (req, res) => {
     res.render("contact.ejs");
