@@ -19,7 +19,7 @@ main()
 .catch((err)=>{
     console.log(err)
 });
-require("dotenv").config();
+
 
 const OpenAI = require("openai");
 
