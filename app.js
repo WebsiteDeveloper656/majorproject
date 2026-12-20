@@ -6,8 +6,10 @@ const initdb = require("./init");
 const path=require("path");
 const methodoverride=require("method-override");
 const ejsMate=require("ejs-mate");
+require("dotenv").config();
+
 async function main(){
-    await mongoose.connect("mongodb://127.0.0.1:27017/base");
+    await mongoose.connect(process.env.ATLASDB_URL);
 }
 
 main()
@@ -98,9 +100,11 @@ app.delete("/listings/:id",async(req,res)=>{
     console.log(deletedlisting);
     res.redirect("/listings"); 
 });
+const PORT = process.env.PORT || 8080;
 
-app.listen(8080,(req,res)=>{
-    console.log("8080 port is working");
+app.listen(PORT,()=>{
+    console.log(`${PORT} port is working`);
 });
+
 initdb 
 
